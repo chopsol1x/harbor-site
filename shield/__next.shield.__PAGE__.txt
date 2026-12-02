@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/0urvnzak5uqbq.js"
+4:"/_next/static/chunks/0opymg7f9-699.js"
+5:"/_next/static/chunks/3zj84ndd51f9-.js"
+6:"/_next/static/chunks/30ynqxmp868ie.js"
+7:"/_next/static/chunks/03xd6t8dymyrj.js"
+8:"/_next/static/chunks/1myc-yt-_rb2_.js"
+9:I[39756,["$3","$4","$5","$6","$7","$8"],"default"]
+a:I[37457,["$3","$4","$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/0d_hncpg1v6vd.js"
+10:I[44058,["$3","$4","$5","$6","$7","$8","$f"],"PageHead"]
+11:I[33636,["$3","$4","$5","$6","$7","$8","$f"],"ShieldView"]
+12:I[97367,["$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$3","$4","$5","$6","$7","$8"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$3","$4","$5","$6","$7","$8"],"$18"]
+1a:I[27201,["$3","$4","$5","$6","$7","$8"],"IconMark"]
+c:X
+c:C
+d:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$L10",null,{"eyebrow":"Shield","title":"Out of public view.","sub":"Shield sends your Hyperliquid USDC to your own shielded Zcash address. Return brings it back as USDC to a fresh Hyperliquid address. Between the two, the chain shows no line from the old wallet to the new one."}],["$","$L11",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/0d_hncpg1v6vd.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$d"}}]]
+1:[["children",{"s":"shield","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Shield · Harbor"}],["$","meta","1",{"name":"description","content":"Send Hyperliquid USDC to your own shielded Zcash address, and come back to a fresh wallet."}],["$","meta","2",{"property":"og:title","content":"Harbor"}],["$","meta","3",{"property":"og:description","content":"The private gateway to Elysium DeFi. Trade, earn, borrow and manage your Hyperliquid assets safely, privately and easily."}],["$","meta","4",{"property":"og:url","content":"https://harborprivacy.pro"}],["$","meta","5",{"property":"og:site_name","content":"Harbor"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"Harbor"}],["$","meta","8",{"name":"twitter:description","content":"The private gateway to Elysium DeFi. Trade, earn, borrow and manage your Hyperliquid assets safely, privately and easily."}],["$","link","9",{"rel":"icon","href":"/icon.svg?icon.06w3q7h77uf7c.svg","sizes":"any","type":"image/svg+xml"}],["$","link","10",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.1a5cyj9j3lxix.png","sizes":"180x180","type":"image/png"}],["$","$L1a","11",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$d"}},"a":"$@1c","u":"$@1d","b":"KpRMHKMFZCdpwg59LJiZi"}
+14:null
+1d:true
+d:300
+d:C
+1c:0
+b:"$undefined"
+1b:"$undefined"
+15:"$undefined"
